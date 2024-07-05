@@ -1,7 +1,9 @@
+import utils.session
 import tkinter as tk
 from tkinter import messagebox
 import random
 
+import utils.transport
 class SudokuGUI:
     def __init__(self, root):
         self.root = root
